@@ -18,7 +18,7 @@ const corsOptions = {
 export const CreateServer = () => {
   const app = express();
 
-  app.all("/api/auth/*splat", toNodeHandler(auth));
+  // app.all("/api/auth/*splat", toNodeHandler(auth));
 
   app
     .use(cors(corsOptions))
